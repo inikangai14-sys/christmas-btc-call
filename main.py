@@ -16,7 +16,7 @@ TEXT = (
     "halving caps new supply at 450 coins a day. Panic did the damage: over $7 "
     "billion liquidated in two days, spot ETFs shed $1.80 billion in the week to "
     "4 December (Farside), yet Friday's selling was 99% BlackRock's IBIT alone, "
-    "one holder's exit, not a verdict. The Fed meets 8-9 December. Christmas Day "
+    "one fund's exit, not a verdict. The Fed meets 8-9 December. Christmas Day "
     "call: $58,000, range the low-forties to the mid-sixties, 50% confidence. "
     "Wrong if a second $1 billion-plus ETF outflow day hits or BTC closes under "
     "the forty-thousand level before 20 December."
